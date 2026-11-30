@@ -3,6 +3,20 @@
 #' @param request Internal parameter for `{shiny}`.
 #'     DO NOT REMOVE.
 #' @import shiny
+#' @import bslib
+#' @import config
+#' @import dataRetrieval
+#' @import dplyr
+#' @import EPATADA
+#' @import ggplot2
+#' @import hydroGOF
+#' @import lubridate
+#' @import plotly
+#' @import purrr
+#' @import rhandsontable
+#' @import sf
+#' @import zip
+#' @import zoo
 #' @noRd
 library(EPATADA)
 library(shiny)
